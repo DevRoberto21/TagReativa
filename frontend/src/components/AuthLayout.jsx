@@ -1,7 +1,6 @@
 import { motion } from 'motion/react';
 import Page from './ui/Page';
 import Panel from './ui/Panel';
-import Icon from './ui/Icon';
 import { rise } from './ui/motionPresets';
 import styles from './AuthLayout.module.css';
 
@@ -10,7 +9,7 @@ export default function AuthLayout({ tagline, children, footer }) {
   return (
     <Page center>
       <motion.div className={styles.brand} variants={rise}>
-        <span className={styles.mark}><Icon name="logo" size={30} /></span>
+        <img className={styles.mark} src="/logo.png" alt="" width="52" height="52" />
         <div>
           <h1 className={styles.wordmark}>TagReativa</h1>
           <p className={styles.tagline}>{tagline}</p>

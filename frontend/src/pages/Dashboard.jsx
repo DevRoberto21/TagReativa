@@ -71,7 +71,7 @@ export default function Dashboard() {
     <Page width="wide" className={styles.page}>
       <motion.header className={styles.topbar} variants={rise}>
         <div className={styles.brand}>
-          <Icon name="logo" size={24} />
+          <img src="/logo.png" alt="" width="28" height="28" />
           <span className={styles.wordmark}>TagReativa</span>
         </div>
         <div className={styles.actions}>
