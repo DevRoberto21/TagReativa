@@ -160,3 +160,7 @@ modelo3d
 # TCC article files
 *TCC*.pdf
 *TCC*.txt
+
+# TCC defense deck (generator + outputs)
+defesa/
+*TCC*.pptx
